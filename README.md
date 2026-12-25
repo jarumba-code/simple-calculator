@@ -17,7 +17,7 @@ A small Python command-line calculator demonstrating basic arithmetic, input val
 ## Run
 
 ```bash
-python "SIMPLE CALCULATOR.py"
+python calculator.py
 ```
 
 ## Test
